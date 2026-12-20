@@ -13,6 +13,10 @@ A Cisco Packet Tracer simulation designed to connect three hospital networks to 
 
 The simulated topology includes a central data center with a core switch and router, three hospital routers, and three floor switches per hospital. Hospital networks include departmental VLANs, local servers, wireless access and voice services.
 
+## Network Topology
+
+![Hospital network topology](Screenshot%202026-12-09%20153241.png)
+
 ## Technologies
 
 | Technology | Purpose |
