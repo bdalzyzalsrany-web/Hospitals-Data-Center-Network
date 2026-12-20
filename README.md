@@ -4,10 +4,19 @@ A Cisco Packet Tracer simulation designed to connect three hospital networks to 
 
 ## Project objectives
 
-- Centralize network administration and monitoring.
-- Segment hospital departments using VLANs.
-- Enable secure site-to-site communication with IPsec VPNs.
-- Restrict unauthorized communication between hospitals.
+- Design a centralized network connecting three independent hospital sites to a single data center.
+- Enable centralized administration, monitoring and access to hospital network devices and servers.
+- Maintain logical isolation between hospitals and prevent unauthorized inter-site communication.
+- Segment administrative, clinical, server, wireless and voice networks using departmental VLANs.
+- Enable inter-VLAN routing and dynamic WAN routing using OSPF.
+- Protect hospital-to-data-center communication using site-to-site IPsec VPNs.
+- Enforce controlled access using extended ACLs while allowing authorized management traffic.
+- Automate client IP addressing using DHCP and DHCP relay.
+- Support secure remote administration through SSH.
+- Centralize network event logging and synchronize device clocks using Syslog and NTP.
+- Support wireless connectivity and IP telephony within hospital networks.
+- Validate network connectivity, segmentation and access policies through simulation and troubleshooting.
+- Demonstrate a structured, scalable enterprise network design in Cisco Packet Tracer.
 
 ## Network architecture
 
